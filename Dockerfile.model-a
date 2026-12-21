@@ -1,3 +1,5 @@
+# wish py version to use wish libraries to install wish model to cpy wish port to use
+# and how how model a start
 FROM python:3.12-slim
 
 WORKDIR /app

@@ -1,3 +1,4 @@
+# manage all the services together
 services:
   model-a-service:
     build:
