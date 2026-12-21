@@ -43,7 +43,7 @@ class MockModelClient:
 def mock_model_services(monkeypatch):
     monkeypatch.setattr(app_module.httpx, "Client", MockModelClient)
 
-
+# check that the home page and health endpoint are working
 def test_home():
     response = client.get("/")
     assert response.status_code == 200
