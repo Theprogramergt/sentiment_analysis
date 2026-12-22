@@ -15,3 +15,4 @@ ENV MODEL_PATH=/app/model.joblib
 EXPOSE 8001
 
 CMD ["sh", "-c", "uvicorn model_service:app --host 0.0.0.0 --port ${PORT:-8001}"]
+# new 
